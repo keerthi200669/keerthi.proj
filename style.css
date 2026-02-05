@@ -1,0 +1,70 @@
+body{
+    background-image: url(rain.jpeg);
+    color:white;
+}
+header{
+    font-size: xx-large;
+    text-align: center;
+    color: rgb(0, 255, 106);
+}
+h3{
+    font-size: x-large;color: #e9e6e6;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    padding: 10px;
+    background-color:aqua;
+    border-radius: 15px;
+}
+#img{
+    background-color: aqua;
+    border: 10px soild;
+    border-radius: 15px;
+    text-align: center;
+   
+}
+.img{
+    border-radius: 45px;
+}
+img{
+    border-radius: 100px;
+    box-shadow: 0 4px 8px 0;
+}
+#image{
+    color: black;
+}
+#intro{
+    background-color: aqua;
+    color: black;
+    border-radius: 15px;
+    text-align: center;
+    
+}
+#ben{
+    background-color: aqua;
+    border-radius: 15px;
+    color: black;
+    
+}
+#met{
+    background-color: aqua;
+    border-radius: 15px;
+    color: black;
+}
+#chall{
+    background-color: aqua;
+    border-radius: 15px;
+    color: black;
+}
+#con{
+    background-color: aqua;
+    border-radius: 15px;
+    color: black;
+}
+footer{
+    background-color: aqua;
+    border-radius: 15px;
+    color: black;
+}
